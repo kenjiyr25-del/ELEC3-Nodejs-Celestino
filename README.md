@@ -50,10 +50,10 @@
 ## Screenshots
 
 ### N1
-![N1 npm start](set1/n1-setup/Screenshots_n1.png)
+![N1 npm start](set1/n1-setup/Screenshot_n1.png)
 
 ### N2
-![N2 operations](set1/n2-calculator/Screenshots_n2.png)
+![N2 operations](set1/n2-calculator/Screenshot_n2.png)
 
 ### N3
-![N3 list](set1/n3-file-manager/Screenshots_n3.png)
+![N3 list](set1/n3-file-manager/Screenshot_n3.png)
