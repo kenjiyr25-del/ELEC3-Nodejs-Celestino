@@ -1,15 +1,24 @@
+/*
+Name: Kenjimor Celestino
+Section: IV-BSIT B
+Activity: N4 - Simple Node.js Server
+Date: 12-06-2026
+-jjjk
+*/
+
+//node set2/n4-server/server.js
 const http = require('http');
 
 const PORT = 8000;
 
-
+// Makes the function in this format simple html format
 function send(res, statusCode, html) {
   res.writeHead(statusCode, { 'Content-Type': 'text/html; charset=utf-8' });
   res.end(html);
 }
 
 const server = http.createServer((req, res) => {
-
+  // Ignore any extension in the URL path
   const path = req.url.split('?')[0];
 
   if (path === '/') {
