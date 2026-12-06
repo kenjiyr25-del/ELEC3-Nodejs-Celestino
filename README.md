@@ -85,9 +85,9 @@ N5 and N6 both use port 3000, so run only one of them at a time.
 ![N5 books API](set2/n5-api/Screenshot_n5.png)
 
 ### N6
-![N6 all books](set2/n6-middleware/Screenshot_n6_all books.png)
-![N6 show book 1](set2/n6-middleware/Screenshot_n6_show book 1.png)
-![N6 add book](set2/n6-middleware/Screenshot_n6_add book.png)
-![N6 update book 1](set2/n6-middleware/Screenshot_n6_update book 1.png)
-![N6 delete book 2](set2/n6-middleware/Screenshot_n6_delete book 2.png)
-![N6 logger output](set2/n6-middleware/Screenshot_n6_logger.png)
+![N6 all books](set2/n6-middleware/screenshot_n6_all_books.png)
+![N6 show book 1](set2/n6-middleware/screenshot_n6_show_book_1.png)
+![N6 add book](set2/n6-middleware/screenshot_n6_add_book.png)
+![N6 update book 1](set2/n6-middleware/screenshot_n6_update_book_1.png)
+![N6 delete book 2](set2/n6-middleware/screenshot_n6_delete_book_2.png)
+![N6 logger output](set2/n6-middleware/screenshot_n6_logger.png)
